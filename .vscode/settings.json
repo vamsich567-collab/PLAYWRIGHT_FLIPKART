@@ -1,0 +1,12 @@
+{
+    "github.copilot.chat.agentDebugLog.fileLogging.enabled": true,
+    "chat.mcp.serverSampling": {
+        "Playwright_Flipkart/.vscode/mcp.json: playwright-test": {
+            "allowedModels": [
+                "copilot/auto",
+                "copilotcli/claude-haiku-4.5",
+                "copilotcli/gpt-4.1"
+            ]
+        }
+    }
+}
